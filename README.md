@@ -1,8 +1,8 @@
-# Deepak Kumar
+# Deepak Kumar Bunker
 
 Cybersecurity | SOC | VAPT | Threat Intelligence
 
-Final-year BCA (Cybersecurity) student at Poornima University, Jaipur, and EC-Council Certified SOC Analyst (C|SA). I train in SOC operations, SIEM monitoring, phishing analysis, incident response and vulnerability assessment, and I build Python-based security automation. Open to entry-level roles in SOC, security analysis, VAPT and threat intelligence.
+Final-year BCA (Cybersecurity) student at Poornima University, Jaipur, and EC-Council Certified SOC Analyst (CSA). I train in SOC operations, SIEM monitoring, phishing analysis, incident response and vulnerability assessment, and I build Python-based security automation. Open to entry-level roles in SOC, security analysis, VAPT and threat intelligence.
 
 ## Projects
 
@@ -12,20 +12,22 @@ Final-year BCA (Cybersecurity) student at Poornima University, Jaipur, and EC-Co
 
 ## Experience
 
-- Operations Intern, ConveyUAll (May 2026 to Aug 2026): CCTV and networking setup, IT infrastructure, technical documentation, client coordination
 - Freelance CCTV and network setup (part-time, ongoing)
+- Operations Intern, ConveyUAll (May 2026 to Aug 2026): CCTV and networking setup, IT infrastructure, technical documentation, client coordination
 
 ## Skills
 
-- SOC and monitoring: Splunk, log analysis, alert triage, incident response, MITRE ATT&CK
-- Threat intelligence: VirusTotal, WHOIS, OSINT, phishing analysis
-- VAPT: Nmap, Nessus, OpenVAS, Nikto, Burp Suite, Metasploit
-- Other tools: Wireshark, CyberChef, Snort
-- Programming: Python, Bash, Git
+- SOC & Monitoring: SOC Operations, SIEM Monitoring: Splunk(SQL), Microsoft Sentinel(KQL), Snort (IDS), Log Analysis, Windows Event Logs, Security Alert Triage, Incident Detection and Response, Escalation
+-Threat Intelligence & OSINT: MITRE ATT&CK Framework, VirusTotal, WHOIS, OSINT Techniques, Phishing Analysis, Ransomware Mitigation, Threat Intelligence
+-VAPT & Ethical Hacking: Vulnerability Assessment and Penetration Testing, OWASP Top 10, Nmap, Nessus, OpenVAS, Nikto, Burp Suite, Metasploit, Kali linux
+-Packet and Malware Analysis Tools: Wireshark, TCPdump, CyberChef, VirusTotal, YARA
+=Networking: TCP/IP, DNS, HTTP/HTTPS, Ports, Networking Fundamentals, Network Security, Firewall, CCTV and Network Setup  
+-Programming & Automation: Bash/Shell scripting, Python, C, Java, Git, SQL/RDBMS
+-Other: Linux, Windows; Technical Documentation and Report Writing; Client Coordination
 
 ## Certifications
 
-- EC-Council Certified SOC Analyst (C|SA)
+- EC-Council Certified SOC Analyst (CSA)
 - Certified Ransomware Protection Officer (CRPO), EU Cyber Academy
 - Certified Phishing Prevention Specialist (CPPS), Hack & Fix Academy
 
