@@ -17,8 +17,10 @@ Final-year BCA (Cybersecurity) student at Poornima University, Jaipur, and EC-Co
 
 ## Skills
 
-- SOC & Monitoring: SOC Operations, SIEM Monitoring: Splunk(SQL), Microsoft Sentinel(KQL), Snort (IDS), Log Analysis, Windows Event Logs, Security Alert Triage, Incident Detection and Response, Escalation
-- Threat Intelligence & OSINT: MITRE ATT&CK Framework, VirusTotal, WHOIS, OSINT Techniques, Phishing Analysis, Ransomware Mitigation, Threat Intelligence
+- # SOC & Monitoring: 
+SOC Operations, SIEM Monitoring: Splunk(SQL), Microsoft Sentinel(KQL), Snort (IDS), Log Analysis, Windows Event Logs, Security Alert Triage, Incident Detection and Response, Escalation
+- # Threat Intelligence & OSINT: 
+MITRE ATT&CK Framework, VirusTotal, WHOIS, OSINT Techniques, Phishing Analysis, Ransomware Mitigation, Threat Intelligence
 - VAPT & Ethical Hacking: Vulnerability Assessment and Penetration Testing, OWASP Top 10, Nmap, Nessus, OpenVAS, Nikto, Burp Suite, Metasploit, Kali linux
 - Packet and Malware Analysis Tools: Wireshark, TCPdump, CyberChef, VirusTotal, YARA
 - Networking: TCP/IP, DNS, HTTP/HTTPS, Ports, Networking Fundamentals, Network Security, Firewall, CCTV and Network Setup  
